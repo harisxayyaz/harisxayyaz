@@ -38,7 +38,7 @@
 
 ## 🚀 Featured
 
-**[Codebase-AI](https://github.com/harisxayyaz)** · Chat with GitHub repositories using LLMs and RAG (code parsing, chunking, embeddings, vector search) · [Live demo](https://codebase-ai.vercel.app)
+**[Codebase-AI](https://github.com/harisxayyaz)** · Chat with GitHub repositories using LLMs and RAG (repository ingestion, chunking, embeddings, vector search) · [Live demo](https://codebase-ai.vercel.app)
 
 **[Portfolio](https://harisayyaz.vercel.app)** · Projects, experience and contact details
 
