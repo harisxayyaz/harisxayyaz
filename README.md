@@ -1,11 +1,12 @@
 ![MasterHead](https://user-images.githubusercontent.com/68038931/147838946-616b4ed7-2e9c-4c03-8cdd-65b2b00b2d79.gif)
 
 <h1 align="center">Hi 👋, I'm Haris Ayyaz</h1>
-<h3 align="center">Full Stack Developer</h3>
+<h3 align="center">Full Stack Engineer</h3>
 
 <p align="center">
 🧑‍💻 Full Stack Engineer at <b>CCRIPT</b> · Previously at <b>Hayaland</b><br/>
-⚙️ Building APIs, real-time systems, integrations and AI-powered apps<br/>
+⚙️ Building APIs, real-time systems, integrations, LLM agents and RAG<br/>
+🌍 2+ years fully remote, working US Eastern hours · Open to remote roles from mid-January 2027<br/>
 🔒 Most of my production work is under NDA, so it isn't public here<br/>
 🎓 B.S. Computer Science, COMSATS · Ex-Chairperson, IEEE Computer Society CUI<br/>
 📫 Reach me at <b>harisayyaz42@gmail.com</b>
@@ -37,6 +38,8 @@
 
 ## 🚀 Featured
 
-**[Codebase-AI](https://github.com/harisxayyaz)** · Chat with GitHub repositories using LLMs and RAG (code parsing, chunking, embeddings, vector search)
+**[Codebase-AI](https://github.com/harisxayyaz)** · Chat with GitHub repositories using LLMs and RAG (code parsing, chunking, embeddings, vector search) · [Live demo](https://codebase-ai.vercel.app)
+
+**[Portfolio](https://harisayyaz.vercel.app)** · Projects, experience and contact details
 
 </div>
